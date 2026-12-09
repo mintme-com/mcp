@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mintme": {
+      "type": "http",
+      "url": "https://mintme.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "mintme",
+  "version": "1.0.0",
+  "mcpServers": {
+    "mintme": {
+      "httpUrl": "https://mintme.com/mcp"
+    }
+  }
+}

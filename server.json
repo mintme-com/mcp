@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mintme/mcp",
+  "description": "MintMe exchange data (markets, prices, order books, trades, tokens) and free token creation links.",
+  "title": "MintMe",
+  "version": "1.2.0",
+  "websiteUrl": "https://www.mintme.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mintme.com/mcp"
+    }
+  ]
+}
