@@ -1,0 +1,14 @@
+{
+  "name": "mintme",
+  "version": "1.0.0",
+  "description": "Official read-only MCP server of MintMe, the crypto exchange and free no-code token creator: markets, tickers, order books, trades, assets, token search and token info, plus free token creation links. No API key.",
+  "author": {
+    "name": "MintMe",
+    "email": "listing@mintme.com"
+  },
+  "homepage": "https://www.mintme.com/",
+  "repository": "https://github.com/mintme-com/mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "crypto", "cryptocurrency exchange", "token creator", "market data", "mintme"],
+  "logo": "logo.png"
+}
