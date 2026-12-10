@@ -2,6 +2,8 @@
 
 # MintMe MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mintme-com-mcp-aeeba682/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mintme-com-mcp-aeeba682)
+
 Official remote [Model Context Protocol](https://modelcontextprotocol.io/) server for [MintMe](https://www.mintme.com/).
 
 MintMe is a crypto exchange and a free, no-code token creator, running since 2018. Anyone can create a token or meme
